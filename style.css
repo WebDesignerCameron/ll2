@@ -1,0 +1,7 @@
+div#maintitle{background: blue; color: white; padding: 3px; margin: auto; width: 360px; }
+body{font-family:"Comic Sans MS"; }
+fieldset{width:360px; outline: 1px solid blue; padding:5px; margin: auto;}
+legend{background: blue; color: white; }
+div.fl{color: black; outline: 0px; }
+button{color: white; background: blue; }
+input{color: black; background: white; outline: 1px solid black; }
